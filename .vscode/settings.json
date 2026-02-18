@@ -1,0 +1,16 @@
+{
+  "editor.tabSize": 2,
+  "editor.formatOnSave": true,
+  "explorer.compactFolders": false,
+  "editor.codeActionsOnSave": {
+    // "source.fixAll.eslint": true
+  },
+  "javascript.format.enable": false,
+  "typescript.format.enable": false,
+  "blueprint.templatesPath": ["./.vscode/.templates"],
+  "eslint.lintTask.enable": true,
+  "todo-tree.general.rootFolder": "./src",
+  "prettier.trailingComma": "none",
+  "workbench.panel.defaultLocation": "right",
+  "svg.preview.autoShow": true
+}
