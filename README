@@ -1,0 +1,72 @@
+Installation & Setup
+
+Install dependencies:
+npm install
+
+
+Create a .env.development file:
+
+API_KEY=your_currencybeacon_key
+
+
+Start the app:
+npm run start:dev
+
+or
+
+npx expo start
+
+Attach your emulator device or phone via cable and follow the instructions in cli
+
+
+
+Features implemented
+
+- Currency selection screen
+- debounced conversion
+- swap currencies
+- local caching with expiry
+- basic error handling
+- clean modular structure
+- separation of concerns
+
+improvements
+
+- Unit tests could be implemented
+- better error handling
+- react native navigation
+- a lot more css work
+- search within the currency selector
+- recently used within currency selector
+- improved formatting with thousands separators
+- offline fallback behaviour, storing raw 1:1 data on pre-used currencies
+- much more robuts input validation
+
+The goal was to strike balance between production structure and not gold plating
+
+
+Design
+Kept the implementation as close to plain RN as possible, without external packages
+Avoid unnecessary abstraction
+Maintain separation of concerns
+Predictable state flow and outcomes
+Ensuring the app behaves expectedly
+
+
+
+Tradeoffs and notes
+I primarly work with bare react native in production envs. For this take home i felt best to keep simple to 
+reduce overheads and focus on the applications structure  but most of the architectural decisions i maintain if not expand on in live envs.
+
+Testing - given more time i'd have written tests for the api, commands, screens and components - along with the reducer.
+Ususally done with JEST and ReactNativeTestingLibrary
+
+Animations and Styling
+I wanted to do more with this but it came down to not having a design in mind, and ended up more in functionality than what it looks like, 
+usually i am backed with Figma or wireframes
+
+Currency picker
+Again, search and filter with fuzzy like fuze, maybe recommended or recently used stored locally.
+
+Thanks for the opportunity, I'd love to work with TDS, I hope this showcases my skills.
+(I'm terrible at writing, usually this bits done with AI but I wanted to keep within the limits of the task)
