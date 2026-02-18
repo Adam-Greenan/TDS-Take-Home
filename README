@@ -58,6 +58,8 @@ Tradeoffs and notes
 I primarly work with bare react native in production envs. For this take home i felt best to keep simple to 
 reduce overheads and focus on the applications structure  but most of the architectural decisions i maintain if not expand on in live envs.
 
+I would also usually write in path/module aliasing for better imports, and have more strict typescript configs
+
 Testing - given more time i'd have written tests for the api, commands, screens and components - along with the reducer.
 Ususally done with JEST and ReactNativeTestingLibrary
 
