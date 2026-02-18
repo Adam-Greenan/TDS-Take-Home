@@ -26,6 +26,7 @@ export const launchApp = async (dispatch: any) => {
           type: "LOAD_SUCCESS",
           payload: parsed.currencies
         });
+        console.log("Loaded from cache");
         return;
       }
     } catch {
@@ -52,6 +53,7 @@ export const launchApp = async (dispatch: any) => {
     );
 
     dispatch({ type: "LOAD_SUCCESS", payload: currencies });
+    console.log("Fetched fresh data");
     return;
   }
 
@@ -59,4 +61,7 @@ export const launchApp = async (dispatch: any) => {
     type: "LOAD_ERROR",
     payload: { message: res.message || "Failed to load currencies" }
   });
+
+  // maybe some side affects to this for error state to be handled and logged,
+  // but by a service layer, be sent to logging server ei sentry or firebase
 };

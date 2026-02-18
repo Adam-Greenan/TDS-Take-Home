@@ -42,30 +42,34 @@ export const CurrencyField: React.FunctionComponent<ICurrencyFieldProps> = ({
 
 const styles = StyleSheet.create({
   container: {
-    flex: 1
+    width: "50%"
   },
   label: {
-    fontSize: 16,
-    fontWeight: "bold",
+    fontSize: 12,
+    fontWeight: "600",
+    opacity: 0.7,
     marginBottom: 6
   },
   touchable: {
     borderWidth: 1,
-    borderColor: "#ccc",
-    borderRadius: 4,
+    borderColor: "rgba(0,0,0,0.15)",
+    borderRadius: 10,
     paddingHorizontal: 12,
-    paddingVertical: 8,
+    paddingVertical: 10,
     flexDirection: "row",
     alignItems: "center",
-    justifyContent: "space-between",
-    backgroundColor: "#f7f7f7"
+    justifyContent: "space-between"
   },
   disabled: {
     opacity: 0.5
   },
   value: {
     fontSize: 16,
-    color: "#333"
+    fontWeight: "600"
+  },
+  placeholder: {
+    fontWeight: "500",
+    opacity: 0.5
   },
   arrow: {
     fontSize: 18,

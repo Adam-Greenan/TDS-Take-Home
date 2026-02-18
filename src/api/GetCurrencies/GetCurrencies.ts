@@ -9,7 +9,7 @@ export interface IGetCurrenciesRequest {}
 export const GetCurrencies = async (
   request: IGetCurrenciesRequest
 ): Promise<IResponse<CurrencyOption[]>> => {
-  if (true) {
+  if (false) {
     const mockResponse: IResponse<CurrencyOption[]> = await import("./mock.json");
     return mockResponse;
   }

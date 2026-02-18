@@ -19,12 +19,12 @@ export interface IConvertData {
 export const Convert = async (
   request: IConvertRequest
 ): Promise<IResponse<IConvertData>> => {
-  if (true) {
+  if (false) {
     const mockResponse: IResponse<IConvertData> = await import("./mock.json");
     return mockResponse;
   }
   try {
-    const response = await fetch(`${BASE_URL}/convert?from=${request.from}&to=${request.to}&amount=${request.amount}`, {
+    const response = await fetch(`${BASE_URL}/convert?from=${request.from}&to=${request.to}&amount=${Number(request.amount)}`, {
       method: "GET",
       headers: {
         Accept: "application/json",
