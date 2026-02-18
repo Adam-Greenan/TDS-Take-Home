@@ -2,6 +2,9 @@
   "status": 200,
   "message": "OK",
   "data": {
-    "message": "Working mock!"
+    "amount": 100,
+    "from": "USD",
+    "to": "EUR",
+    "value": 93.5
   }
 }
